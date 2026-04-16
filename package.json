@@ -1,0 +1,21 @@
+{
+  "name": "misteragente-pro",
+  "version": "1.13.1",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace=@misteragente/api",
+    "build": "npm run build --workspace=@misteragente/api",
+    "start": "npm run start --workspace=@misteragente/api",
+    "test": "npm run test --workspaces",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ext .ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0",
+    "vitest": "^2.0.0",
+    "eslint": "^9.0.0"
+  }
+}

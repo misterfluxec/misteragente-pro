@@ -1,0 +1,21 @@
+{
+  "name": "@misteragente/api",
+  "version": "1.13.1",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.0.0",
+    "dotenv": "^17.4.2",
+    "hono": "^4.0.0",
+    "ioredis": "^5.10.1",
+    "pg": "^8.20.0",
+    "pino": "^9.0.0",
+    "zod": "^3.23.0"
+  }
+}

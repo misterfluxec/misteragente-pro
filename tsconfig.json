@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["apps/api/src/*"],
+      "@core/*": ["apps/api/src/core/*"],
+      "@features/*": ["apps/api/src/features/*"],
+      "@infra/*": ["apps/api/src/infra/*"],
+      "@interfaces/*": ["apps/api/src/interfaces/*"],
+      "@shared/*": ["packages/shared-types/src/*"],
+      "@ai-router": ["packages/ai-router/src/index.ts"]
+    }
+  },
+  "include": ["apps/**/*", "packages/**/*"],
+  "exclude": ["node_modules", "dist", "**/*.test.ts"]
+}
